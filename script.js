@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const TEST_WHATSAPP = "9779845082551";
 
   // PLACEHOLDER: paste the Google Sheet "Publish to web" CSV link between the quotes (see SETUP-GUIDE.md)
-  const PORTFOLIO_CSV_URL = "";
+  const PORTFOLIO_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQhGicj_TVgiKg6qVbIc3QZONCxx8dT5xZPxu73L5c7uVm_pxKpzmrP8O2t8Cv0Lxkjk9UZhM1IPA08/pub?gid=0&single=true&output=csv";
   const CATEGORY_INFO = {
     residential: { label: "Residential", service: "Architectural Design & 3D Elevation" },
     commercial:  { label: "Commercial",  service: "Commercial Design & 3D Elevation" },
