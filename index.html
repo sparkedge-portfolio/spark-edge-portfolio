@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spark-Edge Engineering & Architect | Chitwan, Nepal</title>
+  <meta name="description" content="Spark-Edge Engineering & Architect (SEA) in Ratnanagar-14, Chitwan. Architectural design, 2D floor plans, 3D elevation, interior design, Lumion rendering & walkthrough animation." />
+  <link rel="icon" href="assets/logo-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Spark-Edge Home">
+        <img src="assets/logo-transparent.png" alt="Spark-Edge Engineering & Architect" class="brand-logo" />
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link nav-cta">Contact Us</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Showcase Slider -->
+  <section class="hero" id="home">
+    <div class="hero-slides" id="heroSlides">
+      <article class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero-tag">Ratnanagar Municipality-14, Chitwan</span>
+            <h1>Your Imagination,<br />Our <em>Creation.</em></h1>
+            <p>Architecture, engineering, 3D elevation, interior design, and photorealistic Lumion visualization — crafted from first sketch to final structure.</p>
+            <div class="hero-actions">
+              <a href="#portfolio" class="btn btn-primary">Explore Projects</a>
+              <a href="#contact" class="btn btn-outline">Book a Consultation</a>
+            </div>
+            <div class="hero-project-caption">
+              <span>Featured Concept:</span> Modern Residence Elevation — Chitwan
+            </div>
+          </div>
+        </div>
+      </article>
+
+
+      <article class="hero-slide hero-slide--banner" style="--hero-img: url('assets/hero-banner.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero-tag">Your Local Design Studio</span>
+            <h1>From First Sketch<br />to Finished <em>Structure.</em></h1>
+            <p>Led by our principal architect and civil engineer, Spark-Edge delivers precise drawings, striking elevations, and realistic visualizations for homes and commercial buildings across Chitwan.</p>
+            <div class="hero-actions">
+              <a href="#about" class="btn btn-primary">Meet the Studio</a>
+              <a href="#contact" class="btn btn-outline">Start Your Project</a>
+            </div>
+            <div class="hero-project-caption">
+              <span>Spark-Edge Engineering & Architect:</span> Ratnanagar-14, Chitwan
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero-tag">Lumion Render & Walkthroughs</span>
+            <h1>Designing Your Dream,<br />Building Your <em>Future.</em></h1>
+            <p>Experience your home or commercial complex before construction begins with immersive 3D renders and walkthrough animations.</p>
+            <div class="hero-actions">
+              <a href="#services" class="btn btn-primary">Our Services</a>
+              <a href="#contact" class="btn btn-outline">Get a Quote</a>
+            </div>
+            <div class="hero-project-caption">
+              <span>Featured Concept:</span> Contemporary Villa & Exterior Lighting
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero-tag">Interior Architecture</span>
+            <h1>Thoughtful Spaces.<br />Built Around <em>You.</em></h1>
+            <p>Functional 2D floor planning and bespoke interior architecture tailored for modern living and commercial spaces across Nepal.</p>
+            <div class="hero-actions">
+              <a href="#portfolio" class="btn btn-primary">View Interiors</a>
+              <a href="#process" class="btn btn-outline">How We Work</a>
+            </div>
+            <div class="hero-project-caption">
+              <span>Featured Concept:</span> Minimalist Living & Spatial Design
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="hero-controls">
+      <div class="container hero-controls-inner">
+        <div class="hero-dots" id="heroDots"></div>
+        <div class="hero-arrows">
+          <button class="arrow-btn" id="prevSlide" aria-label="Previous Project">&#8592;</button>
+          <button class="arrow-btn" id="nextSlide" aria-label="Next Project">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Studio Metrics Strip -->
+  <section class="studio-strip">
+    <div class="container strip-grid">
+      <div class="strip-item">
+        <span class="strip-label">Location</span>
+        <strong>Ratnanagar-14, Chitwan</strong>
+      </div>
+      <div class="strip-item">
+        <span class="strip-label">Core Expertise</span>
+        <strong>Architecture & 3D Visualization</strong>
+      </div>
+      <div class="strip-item">
+        <span class="strip-label">Direct Line</span>
+        <strong><a href="tel:+9779865256467">+977 986-5256467</a></strong>
+      </div>
+      <div class="strip-item">
+        <span class="strip-label">Email</span>
+        <strong><a href="mailto:info.sparkedge060@gmail.com">info.sparkedge060@gmail.com</a></strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">SERVICES</span>
+        <h2>Comprehensive Design & Visualization</h2>
+        <p>From initial technical layouts to cinematic walkthrough animations, we bridge engineering precision with creative architecture.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2L4 21h2.5l1.8-4.5h7.4L17.5 21H20L12 2z"/><path d="M9.3 14L12 7.2 14.7 14H9.3z"/><circle cx="12" cy="5" r="1"/></svg>
+          </div>
+          <h3>Architectural Design</h3>
+          <p>Complete residential, commercial, and institutional building concepts balanced for aesthetics, ventilation, Vastu/climate responsiveness, and local municipal bylaws.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">02</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h10v12M9 9v6M13 15h8"/></svg>
+          </div>
+          <h3>2D Floor Plan</h3>
+          <p>Accurate, space-optimized 2D architectural drawings, furniture layouts, and municipal submission plans designed around how you live and work.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+          </div>
+          <h3>3D Elevation</h3>
+          <p>Distinctive exterior facades, material palettes, and lighting compositions that bring your building's street presence and character to life.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">04</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 11V7a3 3 0 013-3h10a3 3 0 013 3v4"/><path d="M2 13a2 2 0 012-2h16a2 2 0 012 2v4H2v-4z"/><path d="M5 17v3M19 17v3"/></svg>
+          </div>
+          <h3>Interior Design</h3>
+          <p>Functional and refined interior concepts for homes, offices, cafés, and retail spaces—covering ceiling details, lighting, textures, and custom millwork.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">05</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 20h8M12 18v2"/><polygon points="10,8.5 15.5,11 10,13.5" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <h3>Lumion Render</h3>
+          <p>Photorealistic high-resolution exterior and interior renders with natural daylighting, landscaping, reflections, and real-world material accuracy.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">06</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M3 8l2-4h14l2 4"/><path d="M8 4l2 4M14 4l2 4"/><polygon points="10,11.5 15,14 10,16.5" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <h3>Walkthrough Animation</h3>
+          <p>Smooth, cinematic 3D video walkthroughs allowing clients and investors to virtually tour every room, facade, and landscape element prior to build.</p>
+        </div>
+      </div>
+
+      <!-- PLACEHOLDER: confirm with the client that construction is offered as described -->
+      <div class="build-band">
+        <div>
+          <h3>Need it built, too?</h3>
+          <p>Our team also handles construction, so the people who design your house also build it. One agreement, one schedule, one team to call.</p>
+        </div>
+        <a href="#contact" class="btn btn-primary">Ask about construction</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <!-- Portfolio cards are built by script.js from the PORTFOLIO list at the top of that file. Photos live in assets/projects/<folder>/project-01.jpg, project-02.jpg ... -->
+  <section class="section section-alt" id="portfolio">
+    <div class="container">
+      <div class="section-header portfolio-top">
+        <div>
+          <span class="eyebrow">PORTFOLIO & CONCEPTS</span>
+          <h2>Selected Works & Visualizations</h2>
+          <p>Explore architectural designs, elevations, interiors, and Lumion renders.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter Portfolio">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="residential">Residential</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+          <button class="filter-btn" data-filter="interior">Interior</button>
+          <button class="filter-btn" data-filter="site">Site</button>
+          <button class="filter-btn" data-filter="render">3D & Lumion</button>
+        </div>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+
+      <p class="cta-center"><a class="btn btn-primary" href="https://www.facebook.com/rajanshrestha.com.np" target="_blank" rel="noopener">See more of our work on Facebook</a></p>
+    </div>
+  </section>
+
+  <!-- How a project runs -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">PROCESS</span>
+        <h2>How a project runs</h2>
+        <p>Four steps, so you know what comes next at every stage.</p>
+      </div>
+      <ol class="timeline" id="steps">
+        <li><h3>Talk and visit the site</h3><p>We listen to your needs, measure the plot and check local building rules.</p></li>
+        <li><h3>Plan and 3D design</h3><p>You get floor plans and 3D views, and we adjust them until they feel right.</p></li>
+        <li><h3>Drawings and approval</h3><p>We prepare the detailed drawings and the papers the municipality needs.</p></li>
+        <li><h3>Build and hand over</h3><p>Construction under our supervision, then a final walk-through with you.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- About & Leadership Section -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img class="founder-portrait" src="assets/founder-portrait.jpg" alt="Principal Engineer & Architect at Spark-Edge" />
+        <div class="about-badge-card">
+          <strong>SEA</strong>
+          <span>Ratnanagar-14, Chitwan</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="eyebrow">ABOUT SPARK-EDGE</span>
+        <h2>Precision Engineering Meets Imaginative Architecture</h2>
+        <p class="about-lead">
+          At <strong>Spark-Edge Engineering & Architect (SEA)</strong>, we believe great buildings begin with attentive listening. Based in Ratnanagar Municipality-14, Chitwan, our studio partners with homeowners, entrepreneurs, and developers to turn ideas into functional, durable, and visually compelling spaces.
+        </p>
+        <p>
+          Whether you need accurate 2D municipal floor plans, bold 3D elevations, tailored interiors, or cinematic Lumion walkthroughs, we deliver clear communication and thoughtful craftsmanship at every step.
+        </p>
+
+        <div class="founder-box">
+          <!-- PLACEHOLDER: founder name, title and registration number -->
+          <div>
+            <h4>Sub-Er. Rajan Shrestha
+</h4>
+            <span>Founding Member & CEO, Spark-Edge Engineering & Architect</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary">Discuss Your Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <!-- PLACEHOLDER: three fake reviews. Replace with real client quotes and names, with permission -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">TESTIMONIALS</span>
+        <h2>What clients say</h2>
+      </div>
+      <div class="review-grid">
+        <blockquote class="review">&ldquo;PLACEHOLDER review text. A real client comment goes here.&rdquo;<cite>PLACEHOLDER Client Name, Chitwan</cite></blockquote>
+        <blockquote class="review">&ldquo;PLACEHOLDER review text. A real client comment goes here.&rdquo;<cite>PLACEHOLDER Client Name, Chitwan</cite></blockquote>
+        <blockquote class="review">&ldquo;PLACEHOLDER review text. A real client comment goes here.&rdquo;<cite>PLACEHOLDER Client Name, Chitwan</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="eyebrow">CONTACT US</span>
+        <h2>Let's Design Your Next Space</h2>
+        <p>Have a plot of land, renovation idea, or commercial project in mind? Send an email inquiry or reach out directly on WhatsApp.</p>
+
+        <div class="contact-cards">
+          <a href="tel:+9779865256467" class="contact-item">
+            <span class="contact-label">Phone / WhatsApp</span>
+            <strong>+977 986-5256467</strong>
+          </a>
+
+          <a href="mailto:info.sparkedge060@gmail.com" class="contact-item">
+            <span class="contact-label">Email Address</span>
+            <strong>info.sparkedge060@gmail.com</strong>
+          </a>
+
+          <div class="contact-item">
+            <span class="contact-label">Office Location</span>
+            <strong>Ratnanagar Municipality-14, Chitwan</strong>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>Request a Design Consultation</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="98XXXXXXXX" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email (Optional)</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="Architectural Design">Architectural Design</option>
+              <option value="2D Floor Plan">2D Floor Plan</option>
+              <option value="3D Elevation">3D Elevation</option>
+              <option value="Interior Design">Interior Design</option>
+              <option value="Lumion Render">Lumion Render</option>
+              <option value="Walkthrough Animation">Walkthrough Animation</option>
+              <option value="Complete Design Package">Complete Design Package</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Project Details</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your site location, plot size, or project requirements..." required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <!-- PLACEHOLDER-TEST: this form emails the test address set in script.js (TEST_EMAIL). Replace with client's real email before delivery -->
+          <button type="submit" class="btn btn-primary" id="submitBtn">Send Email Inquiry</button>
+          <!-- PLACEHOLDER-TEST: WhatsApp number is set in script.js (TEST_WHATSAPP). Replace with client's real number before delivery -->
+          <button type="button" class="btn btn-whatsapp" id="whatsappBtn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Send via WhatsApp</button>
+        </div>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="foot">
+    <div class="container fgrid">
+      <div>
+        <a href="#home" aria-label="Spark-Edge Home"><img class="foot-logo" src="assets/logo-transparent.png" alt="Spark-Edge Engineering & Architect" /></a>
+        <p>Designing Your Dream, Building Your Future.</p>
+        <p class="soc">
+          <a href="https://www.facebook.com/rajanshrestha.com.np" target="_blank" rel="noopener">Facebook</a>
+          <!-- PLACEHOLDER: social links below -->
+          <a href="#placeholder-instagram">Instagram</a><a href="#placeholder-youtube">YouTube</a><a href="#placeholder-tiktok">TikTok</a>
+        </p>
+      </div>
+      <div><h4>Quick links</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#process">Process</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+      <div><h4>Services</h4><a href="#services">Architectural design</a><a href="#services">2D floor plan</a><a href="#services">3D elevation</a><a href="#services">Interior design</a><a href="#services">Lumion render</a><a href="#contact">Construction</a></div>
+      <div><h4>Contact</h4>
+        <a href="tel:+9779865256467">+977 986-5256467</a><a href="mailto:info.sparkedge060@gmail.com">info.sparkedge060@gmail.com</a>
+        <span>Ratnanagar Municipality-14, Chitwan</span>
+        <!-- PLACEHOLDER: opening hours -->
+        <span>PLACEHOLDER opening hours</span>
+      </div>
+    </div>
+    <div class="container legal"><span>&copy; <span id="year"></span> Spark-Edge Engineering & Architect. All rights reserved.</span></div>
+  </footer>
+
+  <!-- Project Lightbox Modal -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <img src="" alt="" id="modalImg" class="modal-img" />
+      <div class="modal-body">
+        <span class="modal-cat" id="modalService"></span>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-loc" id="modalLocation"></p>
+        <p class="modal-desc" id="modalDesc"></p>
+        <a href="#contact" class="btn btn-primary" id="modalInquire">Inquire About Similar Design</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
