@@ -1,0 +1,1 @@
+Drop real photos here named project-01.jpg ... project-06.jpg (1600x1200, JPG, under 300 KB). They replace the PLACEHOLDER images automatically.

@@ -1,14 +1,15 @@
 document.addEventListener("DOMContentLoaded", () => {
   /* -----------------------------------------
-     Test Contact Config (Swap to client's details later)
+    Contact Config 
   ----------------------------------------- */
-  // PLACEHOLDER-TEST: Web3Forms access key tied to the TESTING inbox sparkedge.np@gmail.com.
-  // Before delivery: the client creates his own key at web3forms.com (with his inquiry email) and it replaces this one.
-  const WEB3FORMS_KEY = "74d85624-446e-4215-831c-85ff5c9f4b5c";
-  // PLACEHOLDER-TEST: replace with client's real WhatsApp number before delivery (977 + number)
-  const TEST_WHATSAPP = "9779845082551";
 
-  // PLACEHOLDER: paste the Google Sheet "Publish to web" CSV link between the quotes (see SETUP-GUIDE.md)
+  
+  //Web3Forms access key tied to email sparkedge.np@gmail.com.
+  const WEB3FORMS_KEY = "cc82163c-32b7-4768-b979-e80c12ae26b1";
+  // WhatsApp number (977 + number)
+  const TEST_WHATSAPP = "9779865256467";
+
+  // Google Sheet "Publish to web" CSV link
   const PORTFOLIO_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQhGicj_TVgiKg6qVbIc3QZONCxx8dT5xZPxu73L5c7uVm_pxKpzmrP8O2t8Cv0Lxkjk9UZhM1IPA08/pub?gid=0&single=true&output=csv";
   const CATEGORY_INFO = {
     residential: { label: "Residential", service: "Architectural Design & 3D Elevation" },
