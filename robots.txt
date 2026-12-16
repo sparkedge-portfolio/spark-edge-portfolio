@@ -1,0 +1,7 @@
+# Spark-Edge Engineering & Architect: https://sparkedge.com.np/
+# Every public page may be crawled. The owner admin page is protected by a noindex header, not by this file.
+User-agent: *
+Allow: /
+
+# Site guide for language models: https://sparkedge.com.np/llms.txt
+Sitemap: https://sparkedge.com.np/sitemap.xml

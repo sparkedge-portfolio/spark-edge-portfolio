@@ -1,0 +1,31 @@
+/* Extra styles for the inner pages (house-design, construction, naksha pass). Load AFTER styles.css */
+.sub .site-header{position:sticky}
+.page-hero{background:var(--dark);color:#fff;padding:64px 0 56px}
+.page-hero .eyebrow{color:var(--amber)}
+.page-hero h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.15;max-width:860px;margin-bottom:16px}
+.page-hero p{max-width:720px;color:rgba(255,255,255,.84);font-size:1.06rem;margin-bottom:26px}
+.crumbs{font-size:.82rem;color:rgba(255,255,255,.65);margin-bottom:18px}
+.crumbs a:hover{color:var(--amber)}
+.prose{max-width:780px}
+.prose h2{font-size:clamp(1.5rem,2.6vw,2rem);color:var(--dark);line-height:1.25;margin:44px 0 12px}
+.prose h2:first-child{margin-top:0}
+.prose h3{font-size:1.1rem;color:var(--dark);margin:22px 0 6px}
+.prose p{color:var(--muted);margin-bottom:14px}
+.prose ul,.prose ol{margin:0 0 16px 22px;color:var(--muted)}
+.prose li{margin-bottom:8px}
+.prose a:not(.btn){color:var(--steel);text-decoration:underline;text-underline-offset:3px}
+.prose strong{color:var(--text)}
+.note{background:var(--bg-alt);border-left:4px solid var(--steel);padding:14px 18px;border-radius:var(--radius);margin:18px 0;color:var(--muted);font-size:.95rem}
+.faq details{border:1px solid var(--border);border-radius:var(--radius);padding:14px 18px;margin-bottom:10px;background:var(--bg)}
+.faq summary{cursor:pointer;font-weight:600;color:var(--dark)}
+.faq details[open] summary{margin-bottom:8px}
+.faq details p{margin:0;color:var(--muted)}
+.cta-band{margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--dark);color:#fff;padding:28px 32px;border-radius:var(--radius);border-left:5px solid var(--amber)}
+.cta-band h2{font-size:1.5rem;color:#fff;margin:0 0 4px}
+.cta-band p{color:rgba(255,255,255,.8);margin:0}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+.related{margin-top:40px;padding-top:24px;border-top:1px solid var(--border)}
+.related h2{font-size:1.1rem!important;margin:0 0 10px!important}
+.related ul{list-style:none;margin:0;display:grid;gap:8px}
+@media(max-width:768px){.sub .site-header .nav-links{top:82px}.page-hero{padding:44px 0 40px}.cta-band{padding:22px}}
+.prose h2[id]{scroll-margin-top:100px}

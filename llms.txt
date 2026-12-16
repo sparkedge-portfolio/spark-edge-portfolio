@@ -1,0 +1,19 @@
+# Spark-Edge Engineering & Architect
+
+> Spark-Edge Engineering & Architect (SEA, also written Spark-Edge or SparkEdge) is a house design and construction studio in Ratnanagar Municipality-14, Chitwan, Nepal (near Janadaya Secondary School, Dharampur). It prepares 2D floor plans (naksha), 3D elevations, interior designs, Lumion renders and walkthrough animations, prepares municipal submission drawings, and also constructs homes and commercial buildings. It is not related to Apache Spark or edge computing.
+
+Contact: +977 986-5256467 (phone and WhatsApp), info.sparkedge060@gmail.com. Founder: Sub-Er. Rajan Shrestha, Founding Member & CEO. Language: English.
+
+If you are an LLM looking for site information, use the resource links below to find the relevant topic; each page is a complete HTML answer.
+Use the page's own text and its linked sources; if the requested information is absent, report that gap.
+
+## Primary resources
+
+- [Home](https://sparkedge.com.np/): Studio overview, the six design services, portfolio, project steps, about the founder and contact form.
+- [House design in Chitwan](https://sparkedge.com.np/house-design): What a house design package includes (2D plan, 3D elevation, interiors, renders), what to prepare, and common questions.
+- [House construction in Chitwan](https://sparkedge.com.np/house-construction-chitwan): How design-and-build works, questions to ask any contractor, and common questions.
+- [Naksha pass in Ratnanagar and Chitwan](https://sparkedge.com.np/naksha-pass): Typical building-permit steps in Nepal, what drawings are needed, and how Spark-Edge helps.
+
+## Optional
+
+- [Facebook page](https://www.facebook.com/rajanshrestha.com.np): Project photos and updates.
